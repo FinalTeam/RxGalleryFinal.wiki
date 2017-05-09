@@ -6,8 +6,10 @@
  */
 public class MainActivity extends AppCompatActivity {
 
-    RadioButton mRbRadioIMG, mRbMutiIMG, mRbOpenC,mRbRadioVD,mRbMutiVD,mRbCropZD,mRbCropZVD;
-    Button mBtnOpenSetDir,mBtnOpenDefRadio,mBtnOpenDefMulti,mBtnOpenIMG,mBtnOpenVD,mBtnOpenCrop;
+    RadioButton mRbRadioIMG, mRbMutiIMG, mRbOpenC,
+                mRbRadioVD,mRbMutiVD,mRbCropZD,mRbCropZVD;
+    Button mBtnOpenSetDir,mBtnOpenDefRadio,mBtnOpenDefMulti,
+                mBtnOpenIMG,mBtnOpenVD,mBtnOpenCrop;
     boolean mFlagOpenCrop =false ; //是否拍照并裁剪
 
     //ID
