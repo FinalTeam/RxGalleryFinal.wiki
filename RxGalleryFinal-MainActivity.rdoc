@@ -1,15 +1,12 @@
  
-
 /**
  * 示例
  * @author KARL-dujinyang
  */
 public class MainActivity extends AppCompatActivity {
 
-    RadioButton mRbRadioIMG, mRbMutiIMG, mRbOpenC,
-                mRbRadioVD,mRbMutiVD,mRbCropZD,mRbCropZVD;
-    Button mBtnOpenSetDir,mBtnOpenDefRadio,mBtnOpenDefMulti,
-                mBtnOpenIMG,mBtnOpenVD,mBtnOpenCrop;
+    RadioButton mRbRadioIMG, mRbMutiIMG, mRbOpenC,mRbRadioVD,mRbMutiVD,mRbCropZD,mRbCropZVD;
+    Button mBtnOpenSetDir,mBtnOpenDefRadio,mBtnOpenDefMulti,mBtnOpenIMG,mBtnOpenVD,mBtnOpenCrop;
     boolean mFlagOpenCrop =false ; //是否拍照并裁剪
 
     //ID
@@ -147,7 +144,7 @@ public class MainActivity extends AppCompatActivity {
     private void onClickSelImgListener() {
         mBtnOpenIMG.setOnClickListener(view -> {
             if (mRbRadioIMG.isChecked()) {
-                //以下方式 -- 可选：
+                //以下方式 -- 可选其一：
                 //1.打开单选图片，默认参数
      /*             RxGalleryFinalApi.getInstance(this).setImageRadioResultEvent(new RxBusResultSubscriber<ImageRadioResultEvent>() {
                     @Override
@@ -166,13 +163,36 @@ public class MainActivity extends AppCompatActivity {
                         }).open();
 */
                 //3. 快速打开单选图片,flag使用true不裁剪
-                RxGalleryFinalApi.openRadioSelectImage(this, new RxBusResultSubscriber() {
+
+               /* RxGalleryFinalApi.openRadioSelectImage(this, new RxBusResultSubscriber<ImageRadioResultEvent>() {
                     @Override
-                    protected void onEvent(Object o) throws Exception {
-
+                    protected void onEvent(ImageRadioResultEvent o) throws Exception {
+                        Logger.i("单选图片的回调");
                     }
-                },true);
+                }, true);*/
 
+
+                //4.演示 单选裁剪 并且增加回掉 （裁剪必须在open之前）
+                RxGalleryFinalApi.getInstance(this)
+                        .onCrop(true)//是否裁剪
+                        .openGalleryRadioImgDefault(new RxBusResultSubscriber() {
+                            @Override
+                            protected void onEvent(Object o) throws Exception {
+                                Logger.i("只要选择图片就会触发");
+                            }
+                        })
+                        .onCropImageResult(new IRadioImageCheckedListener() {
+                            @Override
+                            public void selectedImgResult(Object t, boolean isChecked) {
+                                Logger.i("没有裁剪只选择图片的时候产生回调");
+                            }
+
+                            @Override
+                            public void selectedCropImgResult(String path, String imgType) {
+                                Logger.i("裁剪之后的回调");
+                                Toast.makeText(MainActivity.this, "啊啊啊 我被剪了，地址是：" + path, Toast.LENGTH_SHORT).show();
+                            }
+                        });
             } else if (mRbMutiIMG.isChecked()) {
                 //多选图片的方式
                 //1.使用默认的参数
@@ -237,7 +257,7 @@ public class MainActivity extends AppCompatActivity {
                         .subscribe(new RxBusResultSubscriber<ImageRadioResultEvent>() {
                             @Override
                             protected void onEvent(ImageRadioResultEvent imageRadioResultEvent) throws Exception {
-                                Toast.makeText(getBaseContext(), imageRadioResultEvent.getResult().getOriginalPath(), Toast.LENGTH_SHORT).show();
+                                Toast.makeText(getBaseContext(), "选中了图片路径："+imageRadioResultEvent.getResult().getOriginalPath(), Toast.LENGTH_SHORT).show();
                             }
                         });
                 //自定义裁剪
@@ -275,7 +295,7 @@ public class MainActivity extends AppCompatActivity {
 
 
     /**
-     * 多选事件都会在这里执行
+     * 自定义的多选事件都会在这里执行
      */
     public void getMultiListener(){
         //得到多选的事件
