@@ -5,10 +5,12 @@
         okhttp3的版本更改
       </a><br/>
       
-
+- <a href="https://github.com/FinalTeam/RxGalleryFinal/issues/99" target="_blank">
+        Rxjava2支持 #99
+      </a><br/>
 
         
-    
+   
 
    
 - <a href="https://github.com/FinalTeam/RxGalleryFinal/issues/121" target="_blank">
