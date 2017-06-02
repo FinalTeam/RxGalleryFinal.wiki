@@ -1,3 +1,23 @@
+
+### New version 1.0.6
+         -- compile 'cn.finalteam.rxgalleryfinal:library:1.0.6'
+         1. Repair click Home, and then return to the interface, the picture will increase the problem.
+         2. Repair UI preview size for zero nums problems.
+         3. Repair the onresume () life cycle and invoke the onScanCompleted problem.
+         4. Repair cuts(crop), callbacks, and picture MediaActivity closure issues.
+         5. Repair Some models Caton problems.
+
+### New version 1.0.5
+        -- compile 'cn.finalteam.rxgalleryfinal:library:1.0.5'
+        1.Repair 1.0.3 Bug，picasso preview big images of the crash. #119
+        2.Provide the callback after cutting onCropImageResult() ， For close selection interface
+        3.Api Relevant methods to optimize
+        4.Optimization related to Null pointer
+
+### New version 1.0.4
+        -- compile 'cn.finalteam.rxgalleryfinal:library:1.0.4'
+        1.Repair 1.0.3 Bug，picasso preview big images of the crash. #119
+
 ##  New version 1.0.3
         -- the compile 'cn. Finalteam. Rxgalleryfinal: library: 1.0.3'
         1. Repair the custom tailoring proportion function failure # 114
