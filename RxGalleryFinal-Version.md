@@ -1,4 +1,16 @@
 
+### New version 1.0.9
+         -- compile 'cn.finalteam.rxgalleryfinal:library:1.0.9'
+         1. RxJava Update 
+         2. Fix Rxjava Name -> #160
+         3. Add UCrop setting
+         4. Update sample code 
+
+### New version 1.0.8
+         -- compile 'cn.finalteam.rxgalleryfinal:library:1.0.8'
+         1. RxJava Update 
+         2. Repair bug -> #143
+
 ### New version 1.0.7
          -- compile 'cn.finalteam.rxgalleryfinal:library:1.0.7'
          1. RxJava Update to - RxJava2.1
