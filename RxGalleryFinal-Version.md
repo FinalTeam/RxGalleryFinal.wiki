@@ -1,4 +1,8 @@
 
+## Home
+  [Click Me to Home]{https://github.com/FinalTeam/RxGalleryFinal}
+
+
 ### New version 1.1.1
          -- compile 'cn.finalteam.rxgalleryfinal:library:1.1.1'
          1. Repair bug 
