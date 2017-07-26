@@ -1,6 +1,6 @@
 
-## Home
-  [Click Me to Home](https://github.com/FinalTeam/RxGalleryFinal)
+## [Click Me to Home](https://github.com/FinalTeam/RxGalleryFinal)
+ 
 
 
 ### New version 1.1.1
