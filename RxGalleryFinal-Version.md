@@ -1,4 +1,14 @@
 
+### New version 1.1.1
+         -- compile 'cn.finalteam.rxgalleryfinal:library:1.1.1'
+         1. Repair bug 
+         2. #170,#165 ,#167 and fix Image No such file or directory
+         3. Update Sample Code 
+
+### New version 1.1.1
+         -- compile 'cn.finalteam.rxgalleryfinal:library:1.1.0'
+         1. Repair bug #160
+
 ### New version 1.0.9
          -- compile 'cn.finalteam.rxgalleryfinal:library:1.0.9'
          1. RxJava Update 
