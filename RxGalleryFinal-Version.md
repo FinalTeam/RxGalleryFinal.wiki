@@ -1,6 +1,10 @@
 
 ## [Click Me to Home](https://github.com/FinalTeam/RxGalleryFinal)
- 
+
+### New version 1.1.2
+         -- compile 'cn.finalteam.rxgalleryfinal:library:1.1.2'
+         1. Repair bug 
+         2. Fix #175 #178 
 
 
 ### New version 1.1.1
@@ -9,7 +13,7 @@
          2. #170,#165 ,#167 and fix Image No such file or directory
          3. Update Sample Code 
 
-### New version 1.1.1
+### New version 1.1.0
          -- compile 'cn.finalteam.rxgalleryfinal:library:1.1.0'
          1. Repair bug #160
 
