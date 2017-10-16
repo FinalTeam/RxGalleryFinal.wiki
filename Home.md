@@ -5,6 +5,10 @@
  
 The Issues.You can leave a message on our answering machine 
 
+**Special solution**
+ 
+In this article a new method for finding the special solution of Boolean equations is introduced.  
+
 
 ## GalleryFinal  
 
