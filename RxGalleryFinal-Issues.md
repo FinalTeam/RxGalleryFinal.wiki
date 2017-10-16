@@ -1,5 +1,135 @@
 
-# Issues
+# Issues Health-threatening
+
+ 
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/212" class="link-gray-dark no-underline h4 js-navigation-open">
+   uk.co.senab.photoview 冲突
+ </a>
+   
+     
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/207" class="link-gray-dark no-underline h4 js-navigation-open">
+   有没有做7.0的适配？
+ </a>
+  
+ 
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/206" class="link-gray-dark no-underline h4 js-navigation-open">
+   Failed resolution of: Landroid/support/media/ExifInterface
+ </a> 
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/205" class="link-gray-dark no-underline h4 js-navigation-open">
+   华为P10下默认全部照片目录其实没有几张照片
+ </a>
+     
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/204" class="link-gray-dark no-underline h4 js-navigation-open">
+   限制裁剪方式？
+ </a>
+  
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/202" class="link-gray-dark no-underline h4 js-navigation-open">
+   java.util.zip.ZipException: duplicate entry: uk/co/senab/photoview/Compat.class
+ </a>
+ 
+ 
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/201" class="link-gray-dark no-underline h4 js-navigation-open">
+   7.0拍照崩溃
+ </a>
+     
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/197" class="link-gray-dark no-underline h4 js-navigation-open">
+   怎么设置默认打开后置摄像头
+ </a>
+     
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/195" class="link-gray-dark no-underline h4 js-navigation-open">
+   怎么设置隐藏 拍摄照片和录制视频？
+ </a>
+  
+
+    
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/194" class="link-gray-dark no-underline h4 js-navigation-open">
+   混淆打包配置
+ </a> 
+  
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/191" class="link-gray-dark no-underline h4 js-navigation-open">
+   fragment中调用拍照后无法调起裁剪
+ </a> 
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/189" class="link-gray-dark no-underline h4 js-navigation-open">
+   use different Glide version
+ </a>
+ 
+ 
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/184" class="link-gray-dark no-underline h4 js-navigation-open">
+   第一次安装
+ </a>
+    
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/183" class="link-gray-dark no-underline h4 js-navigation-open">
+   冲突?
+ </a>
+ 
+     
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/181" class="link-gray-dark no-underline h4 js-navigation-open">
+   压缩图片逻辑有问题
+ </a>
+ 
+
+    
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/180" class="link-gray-dark no-underline h4 js-navigation-open">
+   能不能直接打开相机？
+ </a>
+     
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/178" class="link-gray-dark no-underline h4 js-navigation-open">
+   #175  并没有解决,MediaGridFragment 642 行,裁剪后  返回的Uri为空
+ </a>
+     
+ 
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/176" class="link-gray-dark no-underline h4 js-navigation-open">
+   java.lang.ClassCastException: cn.finalteam.rxgalleryfinal.Configuration cannot be cast to cn.finalteam.rxgalleryfinal.Configuration
+ </a>
+ 
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/175" class="link-gray-dark no-underline h4 js-navigation-open">
+   有时取到的图片为空的选中之后就会崩溃，自定义单选可裁剪
+ </a>
+ 
+   
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/173" class="link-gray-dark no-underline h4 js-navigation-open">
+   用源代码打包出来的aar文件有问题，库里面的依赖都没了？
+ </a>
+    
+
+     
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/170" class="link-gray-dark no-underline h4 js-navigation-open">
+   多选，怎么选中上次选中的图片
+ </a>
+     
+ 
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/168" class="link-gray-dark no-underline h4 js-navigation-open">
+   大牛，可以尽快开发出来视频录制和视频选择吗？
+ </a>
+     
+      
+
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/167" class="link-gray-dark no-underline h4 js-navigation-open">
+   Android6.0以上拍照闪退
+ </a>
+  
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/165" class="link-gray-dark no-underline h4 js-navigation-open">
+   1.0.4版本在多图选择预览的时候的一个小bug
+ </a>
+  
+ 
+ - <a href="https://github.com//FinalTeam/RxGalleryFinal/issues/162" class="link-gray-dark no-underline h4 js-navigation-open">
+   图片相册选择界面oom
+ </a>
+     
+ 
+
+
+# Issues Top 20
   
 - <a href="https://github.com/FinalTeam/RxGalleryFinal/issues/124" target="_blank">
         okhttp3的版本更改
